@@ -1,0 +1,109 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Corpo do site */
+body {
+    background-color: #0f172a; /* azul escuro moderno */
+    color: #e2e8f0; /* cinza claro */
+    line-height: 1.6;
+}
+
+/* Cabeçalho */
+header {
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(135deg, #1e293b, #0f172a);
+}
+
+header h1 {
+    font-size: 2.5rem;
+    color: #38bdf8; /* azul destaque */
+}
+
+header p {
+    margin-top: 10px;
+    font-size: 1.2rem;
+    color: #94a3b8;
+}
+
+/* Seções */
+section {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+section h2 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    color: #38bdf8;
+    border-left: 4px solid #38bdf8;
+    padding-left: 10px;
+}
+
+/* Sobre */
+#sobre p {
+    font-size: 1.1rem;
+    color: #cbd5e1;
+}
+
+/* Projetos */
+.projeto {
+    background-color: #1e293b;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.projeto:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.projeto h3 {
+    color: #f8fafc;
+    margin-bottom: 8px;
+}
+
+/* Lista de tecnologias */
+#tecnologias ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+#tecnologias li {
+    background-color: #1e293b;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    border: 1px solid #334155;
+}
+
+/* Contato */
+#contato a {
+    color: #38bdf8;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#contato a:hover {
+    text-decoration: underline;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    padding: 30px 10px;
+    margin-top: 40px;
+    background-color: #1e293b;
+    color: #94a3b8;
+    font-size: 0.9rem;
+}
